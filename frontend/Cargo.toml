@@ -1,0 +1,12 @@
+[package]
+name = "frontend"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+dioxus.workspace = true
+reqwest.workspace = true
+
+[features]
+default = ["web"]
+web = ["dioxus/web"]
